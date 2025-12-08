@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+   
+    <link rel="stylesheet" href="Style.css">
     <title>Referencing Website</title>
 </head>
 <body>
@@ -15,85 +16,53 @@
     
     <h1>Referencing Website</h1>
 
-    <label for="weburl">Website URL</label>
-    <input type="text" id="weburl" placeholder="Enter Website URL">
-    <p class="output" id="output1"></p>
+    <!-- Text 1 -->
+    <div class="section">
+    <label for="webauthor">Website Author</label>
+    <input type="text" id="webauthor" placeholder="Enter Website Author" size="40" required>
+    </div>
 
+    <!-- Text 2 -->
+    <div class="section">
+    <label for="webdate">Website Date</label>
+    <input type="date" id="webdate" placeholder="Enter Website Date">
+    </div>
+
+    <!-- Text 3 -->
+    <div class="section">
     <label for="webname">Website Name</label>
-    <input type="text" id="webname" placeholder="Enter Website Name">
-    <p class="output" id="output2"></p>
+    <input type="text" id="webname" placeholder="Enter Website Name" size="40" required>
+    </div>
 
+    <!-- Text 4-->
+    <div class="section">
+    <label for="weburl">Website URL</label>
+    <input type="url" id="weburl" placeholder="Enter Website URL" size="40" required>
+    </div>
+
+    <!-- Text 5 -->
+    <div class="section">
+    <label for="webaccess">Website AccessDate</label>
+    <input type="date" id="webaccess" placeholder="Enter Website AccessDate" required>
+    </div>
+
+    <!-- Outputs -->
+    <div class="outputs">
+    <p class="output" id="output1"></p>     
+    <p class="output" id="output2"></p>
+    <p class="output" id="output3"></p>
+    <p class="output" id="output4"></p>
+    <p class="output" id="output5"></p>
+    </div>
     
+    <!-- Submit Button -->
     <input type="button" id="btn1" value="Submit">
 
  
-<script>
 
-  const txt1 = document.getElementById('weburl');
-  const txt2 = document.getElementById('webname');
-  const btn1 = document.getElementById('btn1');
-  const out1 = document.getElementById('output1');
-  const out2 = document.getElementById('output2');
-
- // const txt2 = document.getElementById('webname');
- // const btn2 = document.getElementById('btn2');
-
-
-  // Source - https://stackoverflow.com/a
-  // Posted by Bharat Ranpariya, modified by community. See post 'Timeline' for change history
-  // Retrieved 2025-11-23, License - CC BY-SA 3.0
-
-  var s = "#include&lt;iostream.h&gt; #include&lt;conio.h&gt;"; 
-  var s1 = "#include<iostream.h> #include<conio.h>";        
-
- // Source - https://stackoverflow.com/a
- // Posted by user1114, modified by community. See post 'Timeline' for change history
- // Retrieved 2025-11-23, License - CC BY-SA 4.0
-
-function htmlEscape(text) {
-   const add = {
-      '&': '&amp;',
-      '<': '&lt;',
-      '>': '&gt;',
-      '"': '&quot;',
-      "'": '&#39;'
-    };
-    return String(text).replace(/[&<>"']/g, a => add[a]);
-  }
-
-  function fun1() {
-    out2.textContent = `${txt2.value}`;
-    out1.textContent = `<${txt1.value}>`;
-   
-
-      }
-
-  btn1.addEventListener('click', fun1);
-//  btn2.addEventListener('click', fun1);
-
-
-  //If 'Enter' is pressed then it will display
-  //txt1.addEventListener('keydown', function(e){
- // if (e.key === 'Enter') fun1();
- //});
-
-</script>
+    <script src="Index.js"></script>
 </body>
 </html>
 
 
 
-<!--    const txt1 = document.getElementById('weburl');
-        const btn1 = document.getElementById('btn1');
-        const out1 = document.getElementById('output1');
-
-        var s = "#include&lt;iostream.h&gt;#include&lt;conio.h&gt;";
-
-        function fun1() {
-          
-            document.getElementById("out1").innerHTML = s;
-
-        }
-
-        btn1.addEventListener('click', fun1);
- -->

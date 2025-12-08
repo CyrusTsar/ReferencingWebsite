@@ -1,0 +1,11 @@
+.section {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.outputs {
+    display: flex;
+    gap: 20px;      /* space between them */
+}
+
