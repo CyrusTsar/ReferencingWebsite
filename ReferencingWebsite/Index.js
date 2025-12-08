@@ -36,11 +36,11 @@ function htmlEscape(text) {
   }
 
   function fun1() {
-    out1.textContent = `${txt1.value}`;
-    out2.textContent = `${txt2.value}`;
-    out3.textContent = `${txt3.value}`;
+    out1.textContent = `${txt1.value},`;
+    out2.textContent = `${txt2.value}.`;
+    out3.textContent = `${txt3.value}[online] Available at:`;
     out4.textContent = `<${txt4.value}>`;
-    out5.textContent = `${txt5.value}`;
+    out5.textContent = `[Accessed ${txt5.value}]`;
       }
 
   btn1.addEventListener('click', fun1);
