@@ -3,6 +3,7 @@
   const txt3 = document.getElementById('webname');
   const txt4 = document.getElementById('weburl');
   const txt5 = document.getElementById('webaccess');
+  const listEl = document.querySelector('ul');
 
   const btn1 = document.getElementById('btn1');
 
@@ -43,7 +44,36 @@ function htmlEscape(text) {
     out5.textContent = `[Accessed ${txt5.value}]`;
       }
 
-  btn1.addEventListener('click', fun1);
+
+btn1.addEventListener('click', () => {
+  fun1();
+
+  const reference = [
+    out1.textContent,
+    out2.textContent,
+    out3.textContent,
+    out4.textContent,
+    out5.textContent
+  ].join(' ');
+
+  if (reference.trim() !== '') {
+    const li = document.createElement('li');
+    li.textContent = reference; // fixes the < >
+    listEl.appendChild(li);
+  }
+});
+
+
+
+  //https://www.geeksforgeeks.org/html/html-clearing-the-input-field/
+  function clearInputs() {
+    document.getElementById('webauthor').value = '';
+    document.getElementById('webdate').value = '';
+    document.getElementById('webname').value = '';
+    document.getElementById('weburl').value = '';
+    document.getElementById('webaccess').value = '';
+}
+
 
 
   //If 'Enter' is pressed then it will display

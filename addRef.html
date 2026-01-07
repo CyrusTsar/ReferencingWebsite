@@ -14,12 +14,14 @@
      Sep 26, 2021 -->
     
     <h1>Referencing Website</h1>
-
+<form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">
     <!-- Text 1 -->
     <div class="section">
     <label for="webauthor">Website Author</label>
     <input type="text" id="webauthor" placeholder="Enter Website Author" size="40" required>
     </div>
+   
+
 
     <!-- Text 2 -->
     <div class="section">
@@ -63,6 +65,12 @@
     <input type="date" id="webaccess" placeholder="Enter Website AccessDate" required>
     </div>
 
+      <!-- Submit Button -->
+    <div class="Button">
+    <input type="button" id="btn1" value="Submit"> 
+    </div>
+    </form>
+
     <!-- Outputs -->
     <div class="outputs">
     <p class="output" id="output1"></p>     
@@ -71,9 +79,19 @@
     <p class="output" id="output4"></p>
     <p class="output" id="output5"></p>
     </div>
+
+    <ul>
+        
+    </ul>
     
-    <!-- Submit Button -->
-    <input type="button" id="btn1" value="Submit">
+  
+
+
+<button onclick="clearInputs()">Click here to clear</button>
+
+ 
+ 
+
 
  
 
