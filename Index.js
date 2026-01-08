@@ -36,12 +36,31 @@ function htmlEscape(text) {
     return String(text).replace(/[&<>"']/g, a => add[a]);
   }
 
+ txt5.addEventListener("change", () => {
+  if (!txt5.value) {
+    formattedDate = "";
+    out5.textContent = "";
+    return;
+  }
+
+  const date = new Date(txt5.value);
+
+  formattedDate = date.toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  });
+
+  out5.textContent = `[Accessed ${formattedDate}]`;
+}); //ChatGPT(2026)
+
+
   function fun1() {
     out1.textContent = `${txt1.value},`;
     out2.textContent = `${txt2.value}.`;
     out3.textContent = `${txt3.value}[online] Available at:`;
     out4.textContent = `<${txt4.value}>`;
-    out5.textContent = `[Accessed ${txt5.value}]`;
+    out5.textContent = `[Accessed ${formattedDate}]`;
       }
 
 
@@ -62,6 +81,7 @@ btn1.addEventListener('click', () => {
     listEl.appendChild(li);
   }
 });
+//https://www.youtube.com/watch?v=cU8ExCAIo7U
 
 
 
