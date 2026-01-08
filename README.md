@@ -5,7 +5,8 @@ Made using HTML, CSS and JavaScript. Meant to be a referencing website based on 
 
 # 
 
-<img width="1191" height="709" alt="image" src="https://github.com/user-attachments/assets/92112bc4-551e-421b-adc8-f2e90add246b" />
+<img width="1189" height="616" alt="image" src="https://github.com/user-attachments/assets/245f9d33-1e26-460d-90ce-6a447aae8fd5" />
+
 
 
 
