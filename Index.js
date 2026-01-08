@@ -58,8 +58,8 @@ function htmlEscape(text) {
   function fun1() {
     out1.textContent = `${txt1.value},`;
     out2.textContent = `${txt2.value}.`;
-    out3.textContent = `${txt3.value}[online] Available at:`;
-    out4.textContent = `<${txt4.value}>`;
+    out3.innerHTML = `<em>${txt3.value}</em>`;
+    out4.textContent = `[online] Available at:<${txt4.value}>`;
     out5.textContent = `[Accessed ${formattedDate}]`;
       }
 
@@ -67,20 +67,23 @@ function htmlEscape(text) {
 btn1.addEventListener('click', () => {
   fun1();
 
+  // Build reference safely
+  //Assistance from ChatGPT(2026)
   const reference = [
-    out1.textContent,
-    out2.textContent,
-    out3.textContent,
-    out4.textContent,
-    out5.textContent
+    htmlEscape(out1.textContent), // title
+    htmlEscape(out2.textContent), // year
+    out3.innerHTML,               // keep italics
+    htmlEscape(out4.textContent), // URL
+    htmlEscape(out5.textContent)  // access date
   ].join(' ');
 
   if (reference.trim() !== '') {
     const li = document.createElement('li');
-    li.textContent = reference; // fixes the < >
+    li.innerHTML = reference;  // render HTML (italics) safely
     listEl.appendChild(li);
   }
 });
+
 //https://www.youtube.com/watch?v=cU8ExCAIo7U
 
 
