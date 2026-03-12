@@ -7,6 +7,13 @@ Made using HTML, CSS and JavaScript. Meant to be a referencing website based on 
 
 <img width="1189" height="616" alt="image" src="https://github.com/user-attachments/assets/245f9d33-1e26-460d-90ce-6a447aae8fd5" />
 
+#
+
+## Updated Version of UI
+
+<img width="1919" height="760" alt="Screenshot 2026-03-12 165659" src="https://github.com/user-attachments/assets/6215975f-59b8-4092-9ead-1fc52c70f4b9" />
+
+
 
 
 
