@@ -1,7 +1,11 @@
 .section {
-    margin-bottom: 20px;
-    padding: 10px;
-    border: 1px solid #ddd;
+  padding: 10px 15px;
+  border-radius: 25px;   /* makes it oval */
+  outline: none;
+  margin-left: 610px;
+  margin-right: auto;
+  
+    /*border: 1px solid #ddd; */
 }
 
 .outputs {
@@ -106,3 +110,78 @@ button:active {
   display: none;
 }
 
+ul.no-bullets {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.h1ref{
+    display: block;
+    margin-right: 125px;
+    text-align: center;
+}
+
+.img-btn {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.oval-button {
+  background-color: #fec23e;
+  color: white;              
+  padding: 10px 25px;        /* Adds height and width */
+  border: none;              /* Removes default border */
+  border-radius: 50px;       /* Makes it oval */
+  cursor: pointer;           /* Changes cursor on hover */
+  font-size: 16px;           /* Adjusts text size */
+}
+
+.oval-button:hover {
+  background-color: #ef4f66; 
+}
+
+
+.textbox{
+  width: 200px;
+  height: 35px;
+  border-radius: 999px;
+  padding-left: 10px;
+}
+
+.button-style{
+
+  background-color: #fec23e;
+  border: none;
+  color: rgb(0, 0, 0);
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin-top: 4px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+.subButton {
+      margin-left: 840px;
+}
+
+.clearButton{
+  margin-left: 700px;
+  position: relative;
+  top: -65px;
+}
+
+.copyButton{
+  margin-left: 580px;
+  position: relative;
+  top: -130px;
+
+}
+
+/*https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_round_buttons*/

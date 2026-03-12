@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="Style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <title>Add Reference</title>
 </head>
 <body>
@@ -12,21 +13,35 @@
      Use JavaScript to Get Value from a Textbox and Display on the Page
      Six Minutes. Smarter.
      Sep 26, 2021 -->
+
+
+     <!--https://fontawesome.com/icons/house-->
+   
+    <div class="heading">
+    <img src="images/refweb.png">
+    </div>
+
+     <button class="oval-button">
+        <a href="Index.html">
+            <i class="fa-solid fa-house"></i>
+        </a>
+    </button>
     
-    <h1>Referencing Website</h1>
-<form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">
+
+    <form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">
     <!-- Text 1 -->
     <div class="section">
-    <label for="webauthor">Website Author</label>
-    <input type="text" id="webauthor" placeholder="Enter Website Author" size="40" required>
+  
+    <input type="text" id="webauthor" placeholder="Enter Website Author" required class="textbox">
+
     </div>
    
 
 
     <!-- Text 2 -->
     <div class="section">
-    <label for="webdate">Website Date</label>
-    <select name="year" id="webdate" placeholder="Enter Website Date">
+ 
+    <select name="year" id="webdate" placeholder="Enter Website Date" class="textbox">
     <option value="2010">2010</option>
     <option value="2011">2011</option>
     <option value="2012">2012</option>
@@ -49,27 +64,41 @@
 
     <!-- Text 3 -->
     <div class="section">
-    <label for="webname">Website Name</label>
-    <input type="text" id="webname" placeholder="Enter Website Name" size="40" required>
+
+    <input type="text" id="webname" placeholder="Enter Website Name" required class="textbox">
     </div>
 
     <!-- Text 4-->
     <div class="section">
-    <label for="weburl">Website URL</label>
-    <input type="url" id="weburl" placeholder="Enter Website URL" size="40" required>
+
+    <input type="url" id="weburl" placeholder="Enter Website URL" required class="textbox">
     </div>
 
     <!-- Text 5 -->
     <div class="section">
-    <label for="webaccess">Website AccessDate</label>
-    <input type="date" id="webaccess" placeholder="Enter Website AccessDate" required>
+
+    <input type="date" id="webaccess" placeholder="Enter Website AccessDate" required class="textbox">
     </div>
 
       <!-- Submit Button -->
-    <div class="Button">
-    <input type="button" id="btn1" value="Submit"> 
-    </div>
+   <div class="subButton">
+    <input type="button" id="btn1" value="Submit" class="button-style"> 
+   </div>
+  
     </form>
+
+    <!--  
+    <div class="clearButton">
+    <button class="button-style" onclick="clearInputs()">
+     Clear Inputs
+    </button>
+    </div>
+
+    <div class="copyButton">
+    <button class="button-style" onclick="myFunction()">
+     Copy text
+    </button>
+    </div>-->
 
     <!-- Outputs -->
     <div class="outputs">
@@ -80,16 +109,17 @@
     <p class="output" id="output5"></p>
     </div>
 
-    <ul>
+    <ul class="no-bullets">
         
     </ul>
-    
-    
-    <button onclick="clearInputs()">Clear Input</button>
+  
 
- 
- 
- 
+    <!-- https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_list_without_bullets -->
+
+   
+    
+
+
 
     <script src="Index.js"></script>
 </body>
