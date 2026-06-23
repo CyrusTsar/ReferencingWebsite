@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Add Video Reference</title>
+</head>
+<body>
+    
+    <!--https://www.youtube.com/watch?v=aEj0Wu33hJM
+     Use JavaScript to Get Value from a Textbox and Display on the Page
+     Six Minutes. Smarter.
+     Sep 26, 2021 -->
+
+
+     <!--https://fontawesome.com/icons/house-->
+   
+    <div class="heading">
+    <img src="images/refweb.png">
+    </div>
+
+     <button class="oval-button">
+        <a href="Index.html">
+            <i class="fa-solid fa-house"></i>
+        </a>
+    </button>
+    
+
+    <form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">
+    <!-- Text 1 -->
+    <div class="section">
+  
+    <input type="text" id="vidauthor" placeholder="Enter YouTube Creator" required class="textbox">
+
+    </div>
+   
+
+
+    <!-- Text 2 -->
+    <div class="section">
+ 
+    <select name="year" id="viddate" placeholder="Enter Video Date" class="textbox">
+    <option value="2010">2010</option>
+    <option value="2011">2011</option>
+    <option value="2012">2012</option>
+    <option value="2013">2013</option>
+    <option value="2014">2014</option>
+    <option value="2015">2015</option>
+    <option value="2016">2016</option>
+    <option value="2017">2017</option>
+    <option value="2018">2018</option>
+    <option value="2019">2019</option>
+    <option value="2020">2020</option>
+    <option value="2021">2021</option>
+    <option value="2022">2022</option>
+    <option value="2023">2023</option>
+    <option value="2024">2024</option>
+    <option value="2025">2025</option>
+    <option value="2026">2026</option>
+    </select>
+    </div>
+
+    <!-- Text 3 -->
+    <div class="section">
+
+    <input type="text" id="vidname" placeholder="Enter Video Name" required class="textbox">
+    </div>
+
+    <!-- Text 4-->
+    <div class="section">
+
+    <input type="url" id="vidurl" placeholder="Enter Video URL" required class="textbox">
+    </div>
+
+    <!-- Text 5 -->
+    <div class="section">
+
+    <input type="date" id="vidaccess" placeholder="Enter Video AccessDate" required class="textbox">
+    </div>
+
+      <!-- Submit Button -->
+   <div class="subButton">
+    <input type="button" id="btn1" value="Submit" class="button-style"> 
+   </div>
+  
+    </form>
+
+    <!--  
+    <div class="clearButton">
+    <button class="button-style" onclick="clearInputs()">
+     Clear Inputs
+    </button>
+    </div>
+
+    <div class="copyButton">
+    <button class="button-style" onclick="myFunction()">
+     Copy text
+    </button>
+    </div>-->
+
+    <!-- Outputs -->
+    <div class="outputs">
+    <p class="output" id="output1"></p>     
+    <p class="output" id="output2"></p>
+    <p class="output" id="output3"></p>
+    <p class="output" id="output4"></p>
+    <p class="output" id="output5"></p>
+    </div>
+
+    <ul class="no-bullets">
+        
+    </ul>
+  
+
+    <!-- https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_list_without_bullets -->
+
+   
+ <div class="navbar">
+
+  <div class="dropdown">
+    <button class="dropbtn">Dropdown
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+     <a href="videoRef.html">YouTube</a>
+      <a href="addJA.html">Journal Article</a>
+      <a href="#">E-Journal Article</a>
+      <a href="addRef.html">Website</a>
+      <a href="#">App</a>
+    </div>
+  </div>
+</div>
+
+
+
+    <script src="videoIndex.js"></script>
+</body>
+</html>

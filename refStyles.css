@@ -1,0 +1,258 @@
+.section {
+  padding: 10px 15px;
+  border-radius: 25px;   /* makes it oval */
+  outline: none;
+  margin-left: 610px;
+  margin-right: auto;
+  
+    /*border: 1px solid #ddd; */
+}
+
+.outputs {
+    display: flex;
+    gap: 20px;      /* space between them */
+}
+
+body {
+    background-color: #199aa0;
+    position: relative;
+}
+
+.heading{
+    display: block;
+    margin-left: 135px;
+    margin-right: auto;
+}
+
+.addref{
+    padding-top: 45px;
+    padding-left: 123px;
+    
+}
+
+.viewref{
+    padding-top: 45px;
+    padding-left: 75px;
+}
+
+.addintext{
+    padding-top: 45px;
+    padding-left: 70px;   
+}
+
+.viewintext{
+    padding-top: 45px;
+    padding-left: 70px;
+}
+
+
+.row {
+  display: flex;
+}
+
+.column {
+  flex: 33.33%;
+  padding: 5px;
+}
+                   
+
+img {
+  border-radius: 25px;
+}
+
+.button {
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: inline-block;
+    text-align: center;
+    font-weight: bold;
+    padding: 0.7em 2em;
+    border: 3px solid #199aa0;
+    border-radius: 2px;
+    position: relative;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.1);
+    color: #199aa0;
+    text-decoration: none;
+    transition: 0.3s ease all;
+    z-index: 1;
+}
+
+button:before {
+    transition: 0.5s all ease;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    right: 50%;
+    bottom: 0;
+    opacity: 0;
+    content: '';
+    background-color: #199aa0;
+    z-index: -1;
+}
+
+button:hover, button:focus {
+    color: azure;
+}
+
+button:hover:before, button:focus:before {
+    transition: 0.5s all ease;
+    left: 0;
+    right: 0;
+    opacity: 1;
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+.output {
+  display: none;
+}
+
+ul.no-bullets {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.h1ref{
+    display: block;
+    margin-right: 125px;
+    text-align: center;
+}
+
+.img-btn {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.oval-button {
+  background-color: #fec23e;
+  color: white;              
+  padding: 10px 25px;        /* Adds height and width */
+  border: none;              /* Removes default border */
+  border-radius: 50px;       /* Makes it oval */
+  cursor: pointer;           /* Changes cursor on hover */
+  font-size: 16px;           /* Adjusts text size */
+}
+
+.oval-button:hover {
+  background-color: #ef4f66; 
+}
+
+
+.textbox{
+  width: 200px;
+  height: 35px;
+  border-radius: 999px;
+  padding-left: 10px;
+}
+
+.button-style{
+
+  background-color: #fec23e;
+  border: none;
+  color: rgb(0, 0, 0);
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin-top: 4px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+.subButton {
+      margin-left: 840px;
+}
+
+.clearButton{
+  margin-left: 700px;
+  position: relative;
+  top: -65px;
+}
+
+.copyButton{
+  margin-left: 580px;
+  position: relative;
+  top: -130px;
+
+}
+
+/*https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_round_buttons*/
+
+
+/* Navbar container */
+.navbar {
+ 
+  background-color: #333;
+  font-family: Arial;
+}
+
+/* Links inside the navbar */
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* The dropdown container */
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+/* Dropdown button */
+.dropdown .dropbtn {
+  font-size: 16px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit; /* Important for vertical align on mobile phones */
+  margin: 0; /* Important for vertical align on mobile phones */
+}
+
+/* Add a red background color to navbar links on hover */
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: red;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+/* Add a grey background color to dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}

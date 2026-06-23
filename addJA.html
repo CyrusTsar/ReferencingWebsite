@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="refStyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Add Journal Article</title>
+</head>
+<body>
+     
+    <div class="heading">
+    <img src="images/refweb.png">
+    </div>
+
+     <button class="oval-button">
+        <a href="Index.html">
+            <i class="fa-solid fa-house"></i>
+        </a>
+    </button>
+    
+
+    <form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">
+    <!-- Text 1 -->
+    <div class="section">
+  
+    <input type="text" id="articleauthor" placeholder="Enter Article Author" required class="textbox">
+
+    </div>
+
+        <!-- Text 2 -->
+    <div class="section">
+ 
+    <select name="year" id="articledate" placeholder="Enter Article Date" class="textbox">
+    <option value="2010">2010</option>
+    <option value="2011">2011</option>
+    <option value="2012">2012</option>
+    <option value="2013">2013</option>
+    <option value="2014">2014</option>
+    <option value="2015">2015</option>
+    <option value="2016">2016</option>
+    <option value="2017">2017</option>
+    <option value="2018">2018</option>
+    <option value="2019">2019</option>
+    <option value="2020">2020</option>
+    <option value="2021">2021</option>
+    <option value="2022">2022</option>
+    <option value="2023">2023</option>
+    <option value="2024">2024</option>
+    <option value="2025">2025</option>
+    <option value="2026">2026</option>
+     <option value="n.d">n.d</option>
+    </select>
+    </div>
+
+    
+    <!-- Text 3 -->
+    <div class="section">
+
+    <input type="text" id="title" placeholder="Enter Title Name" required class="textbox">
+    </div>
+
+
+     <!-- Text 4 -->
+    <div class="section">
+
+    <input type="text" id="nameofj" placeholder="Enter Name of Journal" required class="textbox">
+    </div>
+
+     <!-- Text 5 -->
+    <div class="section">
+
+    <input type="number" id="volnumber" placeholder="Enter VOL Number" required class="textbox">
+    </div>
+
+     <!-- Text 6 -->
+    <div class="section">
+
+    <input type="text" id="issue" placeholder="Enter Issue" required class="textbox">
+    </div>
+
+     <!-- Text 7 -->
+    <div class="section">
+
+    <input type="text" id="pagenumber" placeholder="Enter Page Number" required class="textbox">
+    </div>
+
+    <!-- Text 8-->
+    <div class="section">
+
+    <input type="url" id="weburl" placeholder="Enter J.Article URL" required class="textbox">
+    </div>
+
+       <!-- Text 9 -->
+    <div class="section">
+    <input type="date" id="webaccess" placeholder="Enter J.Article AccessDate" required class="textbox">
+    </div>
+
+      <!-- Submit Button -->
+   <div class="subButton">
+    <input type="button" id="btn1" value="Submit" class="button-style"> 
+   </div>
+  
+    </form>
+
+    <!-- Outputs -->
+    <div class="outputs">
+    <p class="output" id="output1"></p>     
+    <p class="output" id="output2"></p>
+    <p class="output" id="output3"></p>
+    <p class="output" id="output4"></p>
+    <p class="output" id="output5"></p>
+    <p class="output" id="output6"></p>
+    <p class="output" id="output7"></p>
+    <p class="output" id="output8"></p>
+    <p class="output" id="output9"></p>
+    </div>
+
+    <ul class="no-bullets">
+        
+    </ul>
+  
+
+    <!-- https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_list_without_bullets -->
+
+   
+ <div class="navbar">
+
+  <div class="dropdown">
+    <button class="dropbtn">Dropdown
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="videoRef.html">YouTube</a>
+      <a href="addJA.html">Journal Article</a>
+      <a href="addRef.html">Website</a>
+      <a href="#">App</a>
+    </div>
+  </div>
+</div>
+
+  <script src="journalArticleIndex.js"></script>
+
+</body>
+</html>
